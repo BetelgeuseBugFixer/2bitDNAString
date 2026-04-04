@@ -1,3 +1,4 @@
+[![Java CI with Maven](https://github.com/BetelgeuseBugFixer/2bitDNAString/actions/workflows/maven.yml/badge.svg)](https://github.com/BetelgeuseBugFixer/2bitDNAString/actions/workflows/maven.yml)
 # LongDnaString
 
 
