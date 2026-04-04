@@ -23,11 +23,18 @@ Based on the relevant bits (2nd and 3rd) of the standard ASCII/byte representati
 - G = 11
 
 ## Build & Test
+
+### Setup
 ```bash
 mvn clean install
 mvn test
 ```
-
+### Small Example
+````Java
+LongDnaString dna1 = new LongDnaString("ACGTGTGAT");
+LongDnaString dna2 = new LongDnaString("ACGATCGCC");
+LongDnaString combined = dna1.add(dna2);
+````
 
 ## Inspiration & Credits
 This project was inspired by the research on perfect hashing for DNA sequences conducted by Abdullah Ammar Karcioglu and Hasan Bulut.
